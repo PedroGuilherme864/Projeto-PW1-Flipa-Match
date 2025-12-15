@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="icon" href="img/flipaFundao.png">
+    <title>Flipa Match | Início</title>
+</head>
+<body>
+<header id="cabeca">
+    <img src="../img/flipaFundo.png" id="logotipo">
+</header>
+<nav id="navegar">
+     <ul>
+        <li><a href="../../index.html">Início</a></li>
+        <li><a href="noticias.html">Noticias</a></li>
+        <li><a href="gamemaker.html">GameMaker</a></li>
+        <li><a href="eraDosGames.html">Era Dos Games</a></li>
+        <li><a href="sobreNos.html">Sobre Nós</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+    </ul>
+</nav>
+
+    <main>
+        <h1> Inicio </h1>
+        <p>
+            <p class="fontS"> Bem-vindo ao tutorial do Gamemaker aqui iremos ensinar um simples jogo</p>
+            <img src="../img/imagem 3.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Primeiro abra um projeto a tela aparecera dessa forma </p>
+            <img src="../img/imagem faltante.jpg" alt="" class="imgtuto">
+            <p class="fontS"> Indo na barra lateral clique com o botão direito e vá em criar e em sprite
+                assim sera criado um sprite (imagem pixelada) </p>
+            <img src="../img/imagem 4.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Ao clicar duas vezes no sprite criado ira abrir essa tela mostrando varias opções,
+                aqui iremos modificar o tamanho clicando na caixa com 4 setas diagonais </p>
+            <img src="../img/imagem 1.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Vai abrir essa tela aonde vamos mudar o tamanho na area "Dimensionar imagem" onde iremos usar 24pxx24px</p>
+            <img src="../img/imagem 2.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Aqui abre a area dos sprites onde tem varias opções do que será desenhado</p>
+            <img src="../img/imagem 5.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Aqui fizemos um sprite simples de um robozinho, encima temos a opção de por mais quadros, pra fazer uma animaçãozinha dele piscando</p>
+            <img src="../img/imagem 6.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Temos pronto o nosso robozinho, vamos mexer mais nas opções onde colocaremos quantos frames por segundo(FPS) vai ter a animação 
+                 e a colisão que colocamos no manual para ter mais liberdade de customização</p>
+            <img src="../img/imagem 7.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> aqui no canto superior direito iremos centralizar no centro a imagem</p>
+            <img src="../img/imagem 8.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Iremos criar um objeto fazendo o mesmo passo do sprite. </p>
+            <img src="../img/imagem 9.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> O objeto vai ser aonde iremos fazer com que o sprite funcione. 
+                O objeto está vazio então iremos colocar o nosso sprite feito
+            </p>
+            <img src="../img/imagem 10.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Clicamos e abrimos essa area então abrimos a pasta e colocamos nosso sprite </p>
+            <img src="../img/imagem 11.jpeg" alt="" class="imgtutoa">
+            <p class="fontS"> Com o sprite selecionado vamos aos objetos primeiro colocaremos Criar e Etapa </p>
+
+            <img src="../img/imagem 13.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> No criar iremos colocar um codigo que ira definir o tamanho da janela em 1280 porr 720 pixels,
+                depois voltaremos para a Etapa e arrumar os controles do personagem </p>
+            <img src="../img/imagem 14.jpeg" alt="" class="imgtuto">
+            <p class="uma sala toda preta e opções na esquerdafontS"> quando criamos o projeto ja veio com algo criado que é uma sala dando dois cliques abrimos a room,
+                temos uma sala toda preta e opções na esquerda </p>
+            <img src="../img/imagem 15.jpeg" alt="" class="imgtutob">
+            <p class="fontS"> As duas opções são Instances e Background, iremos mexer no Background </p>
+            <img src="../img/imagem 16.jpeg" alt="" class="imgtuto">
+                        <p class="fontS"> Nós fizemos um quadriculado simples de um chão e logo abaixo em propriedades vamos colocar um tamanho de sala </p>
+            <img src="../img/imagem 17.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Nas opções acima vamos por uma grade 16x16 pra ficar mais simples de posicionar nossos objetos </p>
+            <img src="../img/imagem 18.jpeg" alt="" class="imgtutob">
+                        <p class="fontS"> voltando aos objetos iremos fazer mais dois para um coletavel e outro para obstaculo,
+                            e indo a aba de eventos do robozinho colocaremos eventos de colisão com o Obstaculo e Coletavel </p>
+            <img src="../img/imagem 19.jpeg" alt="" class="imgtuto">
+                        <p class="fontS"> colocaremos os objetos novos na sala da forma que você quiser </p>
+
+            <img src="../img/imagem 20.jpeg" alt="" class="imgtutoa">
+                        <p class="fontS"> voltando agora fiz uma animação simples de correr pra dar mais vida ao jogo </p>
+
+            <img src="../img/imagem 29.jpeg" alt="" class="imgtutob">   
+                        <p class="fontS"> Voltando aos eventos  iremos colocar alguns codigos, pra cada tecla de seta iremos fazer ele andar pra uma direção
+                            que são lidas como X e Y, nas teclas da esquerda e direita vamos por um codigo onde dependendo da direção a animação vira junto.
+                            descendo vamos ao codigo de uma variavel onde quando ela atingir o valor 3 ira passar de fase,
+                            agora para a animações trocarem usaremos que quando qualquer tecla for pressionada ele vai tocar a animação, se nenhuma for pressionada ele vai ficar com a animação padrão 
+                        </p>
+            <img src="../img/imagem 26.jpeg" alt="" class="imgtutob">
+            <p class="fontS"> a parte do coletavel vamos por um codigo pra onde se houver colisão do robozinho com o coletavel o coletavel vai ser destruido
+                 e outro pra quando o coletavel for destruido adicinar 1 a variavel do objetivo</p>
+            <img src="../img/imagem 28.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> aqui quando ele encostar a sala ira reiniciar, pra dar a sensação de perder </p>
+            <img src="../img/imagem 22.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> Agora eu criei outro sprite pra uma coisa ficar andando pelo mapa dando mais dificuldade</p>
+            <img src="../img/IMAGEMCRIAR.jpg" alt="" class="imgtuto">
+            <p class="fontS"> No criar iremos fazer com que a velocidade dele na vertical (vsp) e horizontal (hsp) seja aleatoria entre 1 e -1 que vai fazer ele ter velocidade aleatoria</p>
+            <img src="../img/imagem 24.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> vamos por a etapa que ira definir a o quão rapido o inimigo vai se movimentar e quando o inimigo sair da tela ele vai e ricocheteia de volta</p>
+            <img src="../img/imagem 27.jpeg" alt="" class="imgtuto">
+            <p class="fontS"> voltando ao roboziho vamos criar um evento de colisão que tera a mesma fun~ção de resetar a sala quando tocado</p>
+            <br>
+            <h1>E esse foi nosso tutorial de introdução ao Gamemaker</h1>
+        </p>
+    </main>
+    <footer id="rodape">
+        <ul>
+        <h3 id="textFooter">Redes sociais</h3>
+        <li class="Li2">Instagram</li>
+        <li class="Li2">Youtube</li>
+        <li class="Li2">X</li>
+        </ul>
+    </footer>
+</body>
+</html>
